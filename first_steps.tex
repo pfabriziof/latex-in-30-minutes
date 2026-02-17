@@ -1,0 +1,117 @@
+\documentclass[12pt, letterpaper]{article}
+\usepackage{graphicx} % Package to import graphics
+\usepackage{amsmath} % For the equation* environment
+
+\graphicspath{{images/}}
+
+\title{My first LaTex document}
+\author{John Doe \thanks{Funded by Overleaf team.}}
+\date{February 2026}
+
+\begin{document}
+\maketitle
+We have now added a title, author and date to our first \LaTeX{} document!
+
+\section{First Piece of LaTeX}
+Some of the \textbf{greatest} discoveries in the \underline{science} were made by \textbf{\textit{\underline{accident}}}.
+
+Some of the greatest \emph{discoveries} in science were made by accident.
+
+\textit{Some of the greatest \emph{discoveries} in science were made by accident.}
+
+\textbf{Some of the greatest \emph{discoveries} in science were made by accident.}
+
+The universe is inmense and it seems to be homogeneous on a large scale, everywhere we look.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{universe}
+    \caption{Above is a universe picture.}
+    \label{fig:universe}
+\end{figure}
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{mesh}
+    \caption{Above is a nice plot.}
+    \label{fig:mesh1}
+\end{figure}
+
+As you can see in \ref{fig:mesh1}, the function grows near the origin. This example is on page \pageref{fig:mesh1}.
+
+\begin{itemize}
+    \item This is an item
+    \item This is anotheritem
+\end{itemize}
+\begin{enumerate}
+    \item This is the first entry
+    \item This is the second item
+\end{enumerate}
+
+\section{Adding Math Formulas}
+\subsection{Inline Math Mode}
+\begin{math}
+    E=mc^2
+\end{math} is typeset in a paragraph using inline math mode---as is $E=mc^2$, and so too is \(E=mc^2\).
+
+\subsection{Display Math Mode}
+The mass-energy is described by the famous equation \[ E=mc^2 \] discovered in 1905 by Albert Einstein.
+\begin{displaymath}
+    E=m
+\end{displaymath}
+
+In natural units $(c = 1)$, the formula expresses the identity
+\begin{equation}
+    E=m
+\end{equation}
+
+\subsection{More Math Instructions}
+Subscripts in math mode are written as $a_b$ and superscripts are written as $a^b$.
+
+\[ T^{i_1 i_2 \dots i_p}_{j_1 j_2 \dots j_q} = T(x^{i_1},\dots,x^{i_p},e_{j_1},\dots,e_{j_q}) \]
+
+We write integrals using $\int$ and fractions using $\frac{a}{b}$. Limits are placed on integrals using superscripts and subscripts:
+
+\[ \int_0^1 \frac{dx}{e^x} =  \frac{e-1}{e} \]
+
+Lower case Greek letters are written as $\omega$ $\delta$ etc. while upper case Greek letters are written as $\Omega$ $\Delta$.
+
+Mathematical operators are prefixed with a backslash as $\sin(\beta)$, $\cos(\alpha)$, $\log(x)$ etc.
+
+Here is a matrix:
+\begin{equation}
+   \begin{bmatrix}
+       a_{11} & a_{12} & \hdots & a_{1n} \\
+       a_{21} & a_{22} & \hdots & a_{2n} \\
+       \vdots & \vdots & \hdots & \vdots \\
+       a_{n1} & a_{n2} & \hdots & a_{nn}
+   \end{bmatrix}
+\end{equation}
+
+\subsection{Use equation* with amsmath package}
+The well known Pythagorean theorem $x^2 + y^2 = z^2$ was proved to be invalid for other exponents meaning the nex equiation has no integer solutions for $n>2$:
+
+\[ x^n + y^n = z^n \]
+
+This is a simple math expression \(\sqrt{x^2+1}\) inside text.
+And this is also the same:
+\begin{math}
+    \sqrt{x^2+1}
+\end{math}
+but by using another command.
+
+This is a simple math expression without numbering
+\[ \sqrt{x^2+1} \]
+separated from text.
+
+This is also the same:
+\begin{displaymath}
+    \sqrt{x^2+1}
+\end{displaymath}
+
+\ldots and this:
+\begin{equation*} % equation adds a number for reference, equation* doesn't
+    \sqrt{x^2+1}
+\end{equation*}
+
+\end{document}
