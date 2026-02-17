@@ -1,4 +1,6 @@
 \documentclass[12pt, letterpaper]{article}
+% \documentclass[man,a4paper]{apa7} % 'man' for manuscript style
+% \documentclass{IEEEtran}
 \usepackage{graphicx} % Package to import graphics
 \usepackage{amsmath} % For the equation* environment
 
@@ -9,10 +11,22 @@
 \date{February 2026}
 
 \begin{document}
+
 \maketitle
-We have now added a title, author and date to our first \LaTeX{} document!
+\pagebreak
+
+\tableofcontents
+\pagebreak
+
+\listoffigures
+\pagebreak
+
+% \listoftables
+% \pagebreak
 
 \section{First Piece of LaTeX}
+We have now added a title, author and date to our first \LaTeX{} document!
+
 Some of the \textbf{greatest} discoveries in the \underline{science} were made by \textbf{\textit{\underline{accident}}}.
 
 Some of the greatest \emph{discoveries} in science were made by accident.
@@ -23,14 +37,14 @@ Some of the greatest \emph{discoveries} in science were made by accident.
 
 The universe is inmense and it seems to be homogeneous on a large scale, everywhere we look.
 
-\begin{figure}[ht]
+\begin{figure}[ht] % h:here, t:top, b:bottom, p:page float
     \centering
     \includegraphics[width=0.6\textwidth]{universe}
     \caption{Above is a universe picture.}
     \label{fig:universe}
 \end{figure}
 
-\begin{figure}[ht]
+\begin{figure}[ht] % h:here, t:top, b:bottom, p:page float
     \centering
     \includegraphics[width=0.6\textwidth]{mesh}
     \caption{Above is a nice plot.}
